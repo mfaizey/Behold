@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Behold.Pages.OnboardingPage"
+             Title="Welcome to Behold"
+             BackgroundColor="Black">
+
+    <Grid>
+        <!-- Background with floating fragments -->
+        <Grid x:Name="BackgroundGrid">
+            <!-- Floating fragments will be added dynamically -->
+        </Grid>
+
+        <!-- Main content overlay -->
+        <Grid x:Name="ContentGrid">
+            <!-- Opening text -->
+            <Label x:Name="OpeningText"
+                   Text="Each day, one verse is&#10;brought to light"
+                   FontSize="24"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   HorizontalTextAlignment="Center"
+                   Opacity="0" />
+
+            <!-- Daily verse section -->
+            <Border x:Name="DailyVerseFrame"
+                   BackgroundColor="#2C2C2C"
+                   StrokeShape="RoundRectangle 20"
+                   Padding="25"
+                   Margin="20"
+                   Opacity="0"
+                   Scale="0.8">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="THE DAILY VERSE"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#8E44AD"
+                           HorizontalOptions="Center" />
+                    
+                    <Label Text="When you feel directionless"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center" />
+                    
+                    <Border BackgroundColor="#1A1A1A"
+                           StrokeShape="RoundRectangle 15"
+                           Padding="20">
+                        <VerticalStackLayout Spacing="10">
+                            <Label Text="Where do I turn?"
+                                   FontSize="16"
+                                   TextColor="White"
+                                   HorizontalOptions="Center" />
+                            <Label Text="TODAY"
+                                   FontSize="12"
+                                   TextColor="#8E44AD"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Border>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Programs section -->
+            <Border x:Name="ProgramsFrame"
+                   BackgroundColor="#2C2C2C"
+                   StrokeShape="RoundRectangle 20"
+                   Padding="25"
+                   Margin="20"
+                   Opacity="0"
+                   Scale="0.8">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="PROGRAMS"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#8E44AD"
+                           HorizontalOptions="Center" />
+                    
+                    <Label Text="Guided journeys towards a life of meaning"
+                           FontSize="16"
+                           TextColor="White"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center" />
+                    
+                    <!-- Illuminated path image placeholder -->
+                    <Border BackgroundColor="#1A1A1A"
+                           StrokeShape="RoundRectangle 15"
+                           Padding="20"
+                           HeightRequest="200">
+                        <Grid>
+                            <!-- This would contain the illuminated path image -->
+                            <Label Text="Illuminated Path"
+                                   FontSize="14"
+                                   TextColor="#8E44AD"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center" />
+                        </Grid>
+                    </Border>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Final message -->
+            <Label x:Name="FinalMessage"
+                   Text="Uncover the meaning&#10;of your existence"
+                   FontSize="24"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   HorizontalTextAlignment="Center"
+                   Opacity="0" />
+
+            <!-- Closing message -->
+            <Label x:Name="ClosingMessage"
+                   Text="Wisdom from hearts connected to the&#10;Book. Untouched by AI."
+                   FontSize="18"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   HorizontalTextAlignment="Center"
+                   Opacity="0" />
+
+            <!-- Get Started button -->
+            <Button x:Name="GetStartedButton"
+                    Text="Begin Your Journey"
+                    BackgroundColor="#8E44AD"
+                    TextColor="White"
+                    CornerRadius="25"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    Padding="30,15"
+                    HorizontalOptions="Center"
+                    VerticalOptions="End"
+                    Margin="0,0,0,50"
+                    Opacity="0"
+                    Clicked="OnGetStartedClicked" />
+        </Grid>
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Behold.Pages.ProgramsPage"
+             Title="Programs"
+             BackgroundColor="{AppThemeBinding Light=#F8F9FA, Dark=#1A1A1A}">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="25">
+            
+            <!-- Header Section -->
+            <VerticalStackLayout Spacing="15">
+                <Label
+                    Text="PROGRAMS"
+                    FontSize="28"
+                    FontAttributes="Bold"
+                    TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                    HorizontalOptions="Center" />
+                
+                <Label
+                    Text="Guided journeys towards a life of meaning"
+                    FontSize="16"
+                    TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                    HorizontalOptions="Center"
+                    HorizontalTextAlignment="Center" />
+            </VerticalStackLayout>
+
+            <!-- Program Cards -->
+            <VerticalStackLayout Spacing="20">
+                
+                <!-- Purpose Discovery Program -->
+                <Border
+                    BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                    StrokeShape="RoundRectangle 20"
+                    Padding="25">
+                    <Border.Shadow>
+                        <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                    </Border.Shadow>
+                    
+                    <VerticalStackLayout Spacing="15">
+                        <Label
+                            Text="Uncover the meaning of your existence"
+                            FontSize="20"
+                            FontAttributes="Bold"
+                            TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center" />
+                        
+                        <Label
+                            Text="A 7-day journey to discover your purpose through Quranic wisdom and reflection"
+                            FontSize="14"
+                            TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center"
+                            LineBreakMode="WordWrap" />
+                        
+                        <Button
+                            Text="Start Journey"
+                            BackgroundColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                            TextColor="White"
+                            CornerRadius="25"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            Padding="20,15"
+                            Clicked="OnPurposeJourneyClicked" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Peace & Serenity Program -->
+                <Border
+                    BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                    StrokeShape="RoundRectangle 20"
+                    Padding="25">
+                    <Border.Shadow>
+                        <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                    </Border.Shadow>
+                    
+                    <VerticalStackLayout Spacing="15">
+                        <Label
+                            Text="Find peace in troubled times"
+                            FontSize="20"
+                            FontAttributes="Bold"
+                            TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center" />
+                        
+                        <Label
+                            Text="Learn to find inner peace through verses of comfort and guidance"
+                            FontSize="14"
+                            TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center"
+                            LineBreakMode="WordWrap" />
+                        
+                        <Button
+                            Text="Begin Program"
+                            BackgroundColor="{AppThemeBinding Light=#27AE60, Dark=#58D68D}"
+                            TextColor="White"
+                            CornerRadius="25"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            Padding="20,15"
+                            Clicked="OnPeaceProgramClicked" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Gratitude & Contentment Program -->
+                <Border
+                    BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                    StrokeShape="RoundRectangle 20"
+                    Padding="25">
+                    <Border.Shadow>
+                        <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                    </Border.Shadow>
+                    
+                    <VerticalStackLayout Spacing="15">
+                        <Label
+                            Text="Cultivate gratitude and contentment"
+                            FontSize="20"
+                            FontAttributes="Bold"
+                            TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center" />
+                        
+                        <Label
+                            Text="Develop a grateful heart through daily reflection and Quranic teachings"
+                            FontSize="14"
+                            TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center"
+                            LineBreakMode="WordWrap" />
+                        
+                        <Button
+                            Text="Start Program"
+                            BackgroundColor="{AppThemeBinding Light=#3498DB, Dark=#5DADE2}"
+                            TextColor="White"
+                            CornerRadius="25"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            Padding="20,15"
+                            Clicked="OnGratitudeProgramClicked" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Coming Soon -->
+                <Border
+                    BackgroundColor="{AppThemeBinding Light=#F8F9FA, Dark=#2C2C2C}"
+                    StrokeShape="RoundRectangle 20"
+                    Padding="25">
+                    <Border.Shadow>
+                        <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                    </Border.Shadow>
+                    
+                    <VerticalStackLayout Spacing="15">
+                        <Label
+                            Text="More programs coming soon..."
+                            FontSize="18"
+                            FontAttributes="Bold"
+                            TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center" />
+                        
+                        <Label
+                            Text="• Building strong relationships through Islamic values"
+                            FontSize="14"
+                            TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                            HorizontalOptions="Center" />
+                        
+                        <Label
+                            Text="• Overcoming anxiety with faith"
+                            FontSize="14"
+                            TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                            HorizontalOptions="Center" />
+                        
+                        <Label
+                            Text="• Developing patience and resilience"
+                            FontSize="14"
+                            TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                            HorizontalOptions="Center" />
+                    </VerticalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

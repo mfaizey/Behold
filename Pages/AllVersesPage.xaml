@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Behold.Pages.AllVersesPage"
+             Title="All Verses"
+             BackgroundColor="{AppThemeBinding Light=#F8F9FA, Dark=#1A1A1A}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Search and Filter Bar -->
+        <Border
+            Grid.Row="0"
+            BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+            StrokeShape="RoundRectangle 0,0,20,20"
+            Padding="20,15">
+            <Border.Shadow>
+                <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+            </Border.Shadow>
+            
+            <VerticalStackLayout Spacing="15">
+                <SearchBar
+                    x:Name="SearchBar"
+                    Placeholder="Search verses..."
+                    BackgroundColor="Transparent"
+                    TextChanged="OnSearchTextChanged" />
+                
+                <CollectionView
+                    x:Name="CategoryCollection"
+                    ItemsSource="{Binding Categories}"
+                    HeightRequest="40">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Border
+                                BackgroundColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                                StrokeShape="RoundRectangle 20"
+                                Padding="15,8"
+                                Margin="5,0">
+                                <Label
+                                    Text="{Binding}"
+                                    TextColor="White"
+                                    FontSize="12"
+                                    FontAttributes="Bold" />
+                            </Border>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </VerticalStackLayout>
+        </Border>
+
+        <!-- Verses List -->
+        <CollectionView
+            Grid.Row="1"
+            x:Name="VersesCollection"
+            ItemsSource="{Binding Verses}"
+            Margin="20,10,20,20">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border
+                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                        StrokeShape="RoundRectangle 15"
+                        Padding="20"
+                        Margin="0,5">
+                        <Border.Shadow>
+                            <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                        </Border.Shadow>
+                        
+                        <VerticalStackLayout Spacing="15">
+                            <!-- Arabic Text -->
+                            <Label
+                                Text="{Binding ArabicText}"
+                                FontSize="20"
+                                TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                                HorizontalOptions="Center"
+                                HorizontalTextAlignment="Center"
+                                LineBreakMode="WordWrap" />
+                            
+                            <!-- Translation -->
+                            <Label
+                                Text="{Binding Translation}"
+                                FontSize="16"
+                                TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                                HorizontalOptions="Center"
+                                HorizontalTextAlignment="Center"
+                                LineBreakMode="WordWrap" />
+                            
+                            <!-- Reference and Category -->
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                
+                                <Label
+                                    Grid.Column="0"
+                                    Text="{Binding Reference}"
+                                    FontSize="14"
+                                    TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                                    VerticalOptions="Center" />
+                                
+                                <Border
+                                    Grid.Column="1"
+                                    BackgroundColor="{AppThemeBinding Light=#E8DAEF, Dark=#4A2C5A}"
+                                    StrokeShape="RoundRectangle 10"
+                                    Padding="8,4">
+                                    <Label
+                                        Text="{Binding Category}"
+                                        FontSize="12"
+                                        TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                                        FontAttributes="Bold" />
+                                </Border>
+                            </Grid>
+                            
+                            <!-- Action Buttons -->
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                
+                                <Button
+                                    Grid.Column="0"
+                                    Text="Share"
+                                    BackgroundColor="{AppThemeBinding Light=#27AE60, Dark=#58D68D}"
+                                    TextColor="White"
+                                    CornerRadius="20"
+                                    FontSize="14"
+                                    FontAttributes="Bold"
+                                    Padding="15,8"
+                                    Margin="0,0,5,0"
+                                    Clicked="OnShareVerseClicked" />
+                                
+                                <Button
+                                    Grid.Column="1"
+                                    Text="Bookmark"
+                                    BackgroundColor="{AppThemeBinding Light=#3498DB, Dark=#5DADE2}"
+                                    TextColor="White"
+                                    CornerRadius="20"
+                                    FontSize="14"
+                                    FontAttributes="Bold"
+                                    Padding="15,8"
+                                    Margin="5,0,0,0"
+                                    Clicked="OnBookmarkVerseClicked" />
+                            </Grid>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+
+</ContentPage>

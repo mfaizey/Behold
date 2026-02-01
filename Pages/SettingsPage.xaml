@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Behold.Pages.SettingsPage"
+             Title="Settings"
+             BackgroundColor="{AppThemeBinding Light=#F8F9FA, Dark=#1A1A1A}">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="25">
+            
+            <!-- Header Section -->
+            <VerticalStackLayout Spacing="15">
+                <Label
+                    Text="Settings"
+                    FontSize="28"
+                    FontAttributes="Bold"
+                    TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                    HorizontalOptions="Center" />
+                
+                <Label
+                    Text="Customize your Behold experience"
+                    FontSize="16"
+                    TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                    HorizontalOptions="Center"
+                    HorizontalTextAlignment="Center" />
+            </VerticalStackLayout>
+
+            <!-- Notification Settings -->
+            <Border
+                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                StrokeShape="RoundRectangle 20"
+                Padding="25">
+                <Border.Shadow>
+                    <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                </Border.Shadow>
+                
+                <VerticalStackLayout Spacing="20">
+                    <Label
+                        Text="NOTIFICATIONS"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}" />
+                    
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        
+                        <Label
+                            Grid.Column="0"
+                            Text="Daily verse reminders"
+                            FontSize="16"
+                            TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                            VerticalOptions="Center" />
+                        
+                        <Switch
+                            Grid.Column="1"
+                            x:Name="DailyReminderSwitch"
+                            OnColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                            ThumbColor="White" />
+                    </Grid>
+                    
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        
+                        <Label
+                            Grid.Column="0"
+                            Text="Program reminders"
+                            FontSize="16"
+                            TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                            VerticalOptions="Center" />
+                        
+                        <Switch
+                            Grid.Column="1"
+                            x:Name="ProgramReminderSwitch"
+                            OnColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                            ThumbColor="White" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Display Settings -->
+            <Border
+                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                StrokeShape="RoundRectangle 20"
+                Padding="25">
+                <Border.Shadow>
+                    <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                </Border.Shadow>
+                
+                <VerticalStackLayout Spacing="20">
+                    <Label
+                        Text="DISPLAY"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}" />
+                    
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        
+                        <Label
+                            Grid.Column="0"
+                            Text="Dark mode"
+                            FontSize="16"
+                            TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                            VerticalOptions="Center" />
+                        
+                        <Switch
+                            Grid.Column="1"
+                            x:Name="DarkModeSwitch"
+                            OnColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                            ThumbColor="White" />
+                    </Grid>
+                    
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        
+                        <Label
+                            Grid.Column="0"
+                            Text="Large text"
+                            FontSize="16"
+                            TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                            VerticalOptions="Center" />
+                        
+                        <Switch
+                            Grid.Column="1"
+                            x:Name="LargeTextSwitch"
+                            OnColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                            ThumbColor="White" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- App Information -->
+            <Border
+                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                StrokeShape="RoundRectangle 20"
+                Padding="25">
+                <Border.Shadow>
+                    <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                </Border.Shadow>
+                
+                <VerticalStackLayout Spacing="15">
+                    <Label
+                        Text="ABOUT"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}" />
+                    
+                    <Label
+                        Text="Behold v1.0"
+                        FontSize="16"
+                        TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}" />
+                    
+                    <Label
+                        Text="Your companion through the Quran's timeless wisdom"
+                        FontSize="14"
+                        TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                        LineBreakMode="WordWrap" />
+                    
+                    <Button
+                        Text="Rate App"
+                        BackgroundColor="{AppThemeBinding Light=#F39C12, Dark=#F7DC6F}"
+                        TextColor="White"
+                        CornerRadius="20"
+                        FontSize="14"
+                        FontAttributes="Bold"
+                        Padding="20,10"
+                        Clicked="OnRateAppClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Support -->
+            <Border
+                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                StrokeShape="RoundRectangle 20"
+                Padding="25">
+                <Border.Shadow>
+                    <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                </Border.Shadow>
+                
+                <VerticalStackLayout Spacing="15">
+                    <Label
+                        Text="SUPPORT"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}" />
+                    
+                    <Button
+                        Text="Contact Us"
+                        BackgroundColor="{AppThemeBinding Light=#3498DB, Dark=#5DADE2}"
+                        TextColor="White"
+                        CornerRadius="20"
+                        FontSize="14"
+                        FontAttributes="Bold"
+                        Padding="20,10"
+                        Clicked="OnContactUsClicked" />
+                    
+                    <Button
+                        Text="Privacy Policy"
+                        BackgroundColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                        TextColor="White"
+                        CornerRadius="20"
+                        FontSize="14"
+                        FontAttributes="Bold"
+                        Padding="20,10"
+                        Clicked="OnPrivacyPolicyClicked" />
+                    
+                    <Button
+                        Text="Reset Onboarding"
+                        BackgroundColor="{AppThemeBinding Light=#E74C3C, Dark=#EC7063}"
+                        TextColor="White"
+                        CornerRadius="20"
+                        FontSize="14"
+                        FontAttributes="Bold"
+                        Padding="20,10"
+                        Clicked="OnResetOnboardingClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

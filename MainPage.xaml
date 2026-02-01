@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Behold.MainPage"
+             Title="Behold"
+             BackgroundColor="{AppThemeBinding Light=#F8F9FA, Dark=#1A1A1A}">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="30">
+            
+            <!-- Header Section -->
+            <VerticalStackLayout Spacing="15">
+                <Label
+                    Text="Behold"
+                    FontSize="32"
+                    FontAttributes="Bold"
+                    TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                    HorizontalOptions="Center" />
+                
+                <Label
+                    Text="Your companion through the Quran's timeless wisdom"
+                    FontSize="16"
+                    TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                    HorizontalOptions="Center"
+                    HorizontalTextAlignment="Center" />
+            </VerticalStackLayout>
+
+            <!-- Daily Verse Card -->
+            <Border
+                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                StrokeShape="RoundRectangle 20"
+                Padding="25">
+                <Border.Shadow>
+                    <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                </Border.Shadow>
+                
+                <VerticalStackLayout Spacing="20">
+                    <Label
+                        Text="THE DAILY VERSE"
+                        FontSize="14"
+                        FontAttributes="Bold"
+                        TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                        HorizontalOptions="Center" />
+                    
+                    <Label
+                        x:Name="DailyVerseText"
+                        Text="وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا"
+                        FontSize="24"
+                        TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                        HorizontalOptions="Center"
+                        HorizontalTextAlignment="Center"
+                        LineBreakMode="WordWrap" />
+                    
+                    <Label
+                        x:Name="DailyVerseTranslation"
+                        Text="And whoever fears Allah - He will make for him a way out"
+                        FontSize="16"
+                        TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                        HorizontalOptions="Center"
+                        HorizontalTextAlignment="Center"
+                        LineBreakMode="WordWrap" />
+                    
+                    <Label
+                        x:Name="DailyVerseReference"
+                        Text="Quran 65:2"
+                        FontSize="14"
+                        TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                        HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- When You Feel Section -->
+            <VerticalStackLayout Spacing="15">
+                <Label
+                    Text="When you feel directionless"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                    HorizontalOptions="Center" />
+                
+                <Label
+                    Text="When you feel anxious"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                    HorizontalOptions="Center" />
+                
+                <Label
+                    Text="When you feel unsure"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    TextColor="{AppThemeBinding Light=#2C3E50, Dark=#FFFFFF}"
+                    HorizontalOptions="Center" />
+            </VerticalStackLayout>
+
+            <!-- Programs Section -->
+            <Border
+                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#2C2C2C}"
+                StrokeShape="RoundRectangle 20"
+                Padding="25">
+                <Border.Shadow>
+                    <Shadow Brush="Black" Offset="0,2" Radius="8" Opacity="0.3" />
+                </Border.Shadow>
+                
+                <VerticalStackLayout Spacing="15">
+                    <Label
+                        Text="PROGRAMS"
+                        FontSize="14"
+                        FontAttributes="Bold"
+                        TextColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                        HorizontalOptions="Center" />
+                    
+                    <Label
+                        Text="Guided journeys towards a life of meaning"
+                        FontSize="16"
+                        TextColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                        HorizontalOptions="Center"
+                        HorizontalTextAlignment="Center" />
+                    
+                    <Button
+                        Text="Uncover the meaning of your existence"
+                        BackgroundColor="{AppThemeBinding Light=#8E44AD, Dark=#BB8FCE}"
+                        TextColor="White"
+                        CornerRadius="25"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        Padding="20,15"
+                        Clicked="OnProgramsClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Action Buttons -->
+            <VerticalStackLayout Spacing="15">
+                <Button
+                    Text="Share Today's Verse"
+                    BackgroundColor="{AppThemeBinding Light=#27AE60, Dark=#58D68D}"
+                    TextColor="White"
+                    CornerRadius="25"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    Padding="20,15"
+                    Clicked="OnShareClicked" />
+                
+                <Button
+                    Text="View All Verses"
+                    BackgroundColor="{AppThemeBinding Light=#3498DB, Dark=#5DADE2}"
+                    TextColor="White"
+                    CornerRadius="25"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    Padding="20,15"
+                    Clicked="OnViewAllClicked" />
+                
+                <Button
+                    Text="Settings"
+                    BackgroundColor="{AppThemeBinding Light=#7F8C8D, Dark=#BDC3C7}"
+                    TextColor="White"
+                    CornerRadius="25"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    Padding="20,15"
+                    Clicked="OnSettingsClicked" />
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
